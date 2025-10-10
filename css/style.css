@@ -2033,6 +2033,26 @@ Facebook
 	padding-left: 10px;
 }
 
+/* メンバーリスト用のスタイル */
+.member-list {
+	list-style-type: none;
+	padding-left: 30px;
+}
+
+.member-list li {
+	display: flex;
+	align-items: baseline;
+}
+
+.member-name {
+	display: inline-block;
+	width: 180px;
+}
+
+.member-note {
+	color: #555;
+}
+
 
 
 
