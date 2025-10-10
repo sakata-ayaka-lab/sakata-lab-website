@@ -352,8 +352,36 @@ header h1 a img {
 	font-size: 16px;
 }
 
-.content .ul_news li a span.date {
-	padding-right: 20px;
+/* ニュースリストの整列スタイル */
+.ul_news li {
+	display: grid;
+	grid-template-columns: 150px 80px 1fr;
+	align-items: start;
+	gap: 1em;
+	padding: 20px 0;
+	border-bottom-width: 1px;
+	border-bottom-style: dotted;
+	border-bottom-color: #999;
+}
+
+.ul_news .news-text {
+	color: #333;
+	line-height: 30px;
+	padding: 0;
+}
+
+.ul_news .news-text a {
+	color: #333;
+	text-decoration: none;
+	padding: 0;
+	line-height: inherit;
+}
+
+.ul_news .news-text a:hover {
+	color: #0099CC;
+}
+
+.content .ul_news li span.date {
 	color: #888;
 }
 
@@ -361,29 +389,12 @@ header h1 a img {
 	display: inline-block;
 	padding-left: 5px;
 	padding-right: 5px;
-	background-color: #F90;
+	background-color: #A58FAB;
 	color: #FFF;
-	margin-right: 5px;
 }
 
 .content .ul_news li span.i_con.cl2 {
-	background-color: #36BEAD;
-}
-
-.content .ul_news li a {
-	display: block;
-	color: #333;
-	line-height: 30px;
-	padding: 20px;
-	border-bottom-width: 1px;
-	border-bottom-style: dotted;
-	border-bottom-color: #999;
-	text-decoration: none;
-}
-
-.content .ul_news li a:hover {
-	color: #000;
-	background-color: #FFF;
+	background-color: #C9A3B3;
 }
 
 
@@ -972,7 +983,6 @@ footer .box_pr {
 
 
 
-
 @media screen and (min-width:960px) {
 	body {
 		font-size: 16px;
@@ -1484,7 +1494,7 @@ PCグローバルナビ
 
 .loop_wrap ul li a span {
 	display: inline-block;
-	background-color: #36BEAD;
+	background-color: #C9A3B3;
 	color: #FFF;
 	font-size: 12px;
 	position: absolute;
@@ -1954,7 +1964,7 @@ dl.faq dd::before {
 	display: block;
 	color: #FFF;
 	font-size: 12px;
-	background-color: #36BEAD;
+	background-color: #C9A3B3;
 	position: absolute;
 	top: 5px;
 	left: 5px;
