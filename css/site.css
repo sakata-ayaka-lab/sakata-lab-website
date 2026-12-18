@@ -29,26 +29,26 @@ a { color: var(--color-link); text-decoration-thickness: 1px; text-underline-off
 a:hover { text-decoration-thickness: 2px; }
 
 /* ---- ヘッダー */
-.site-header { padding: 28px 20px 0; }
+.site-header { padding: 18px 20px 0; }
 .site-header-inner {
   max-width: var(--measure);
   margin: 0 auto;
   border-bottom: 2px solid var(--color-text);
 }
 /* ロゴ｜坂田研究室／所属 を表札のように並べる */
-.site-title a { color: var(--color-text); text-decoration: none; display: inline-flex; align-items: center; gap: 14px; }
-.site-logo { height: 34px; width: auto; }
-.site-title-text { display: block; padding-left: 14px; border-left: 1px solid var(--color-line); line-height: 1.5; }
-.site-title-ja { display: block; font-size: 19px; font-weight: 700; letter-spacing: .14em; }
-.site-title-affil { display: block; font-family: var(--mincho); font-size: 12px; letter-spacing: .04em; color: var(--color-muted); }
-.site-nav { margin-top: 18px; border-top: 1px solid var(--color-line); }
+.site-title a { color: var(--color-text); text-decoration: none; display: inline-flex; align-items: center; gap: 12px; }
+.site-logo { height: 26px; width: auto; }
+.site-title-text { display: block; padding-left: 12px; border-left: 1px solid var(--color-line); line-height: 1.45; }
+.site-title-ja { display: block; font-size: 16px; font-weight: 700; letter-spacing: .12em; }
+.site-title-affil { display: block; font-family: var(--mincho); font-size: 11px; letter-spacing: .04em; color: var(--color-muted); }
+.site-nav { margin-top: 12px; border-top: 1px solid var(--color-line); }
 .site-nav ul { display: flex; flex-wrap: wrap; }
 .site-nav a {
   display: block;
-  padding: 8px 16px;
+  padding: 6px 14px;
   color: var(--color-text);
   text-decoration: none;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 500;
 }
 .site-nav li:first-child a { padding-left: 0; }
@@ -59,7 +59,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* ---- 本文 */
 .site-main { max-width: var(--measure); margin: 0 auto; padding: 0 20px 72px; counter-reset: sec; }
 
-.page-header { padding: 48px 0 8px; }
+.page-header { padding: 36px 0 8px; }
 .page-en { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--color-link); }
 .page-header h1 { font-size: 28px; font-weight: 700; letter-spacing: .08em; line-height: 1.5; }
 .page-lead { margin-top: 8px; color: var(--color-muted); }
@@ -193,12 +193,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  .site-header { padding-top: 20px; }
+  .site-header { padding-top: 14px; }
   .site-title a { gap: 10px; }
-  .site-logo { height: 26px; }
+  .site-logo { height: 22px; }
   .site-title-text { padding-left: 10px; }
-  .site-title-ja { font-size: 16px; }
-  .site-title-affil { font-size: 11px; }
+  .site-title-ja { font-size: 15px; }
+  .site-title-affil { font-size: 10.5px; }
   .site-nav a { padding: 6px 10px; font-size: 14px; }
   .intro-lead { font-size: 18px; }
   .news-item { grid-template-columns: 1fr; }
