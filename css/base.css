@@ -95,6 +95,7 @@ a { color: inherit; }
   font: 12px/1.4 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
 }
 .pattern-switcher-label { padding: 0 6px; opacity: .7; }
-.pattern-switcher a { padding: 4px 10px; border-radius: 4px; color: #fff; text-decoration: none; }
-.pattern-switcher a:hover { background: rgba(255, 255, 255, .15); }
-.pattern-switcher a[aria-current] { background: #fff; color: #111; }
+/* サイト側のリンク色（ホバー時の紺など）に影響されないよう、文字色を固定する */
+.pattern-switcher a, .pattern-switcher a:hover, .pattern-switcher a:focus { padding: 4px 10px; border-radius: 4px; color: #fff; text-decoration: none; }
+.pattern-switcher a:hover { background: rgba(255, 255, 255, .2); }
+.pattern-switcher a[aria-current], .pattern-switcher a[aria-current]:hover { background: #fff; color: #111; }
