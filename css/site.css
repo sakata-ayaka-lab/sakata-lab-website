@@ -35,10 +35,9 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 auto;
   border-bottom: 2px solid var(--color-text);
 }
-/* ハートのアイコンを「坂田研究室／所属」の横に添える */
-.site-title a { color: var(--color-text); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
-.site-logo { display: none; }
-.site-icon { height: 30px; width: 30px; }
+/* ロゴをアイコンのように「坂田研究室／所属」の横に添える */
+.site-title a { color: var(--color-text); text-decoration: none; display: inline-flex; align-items: center; gap: 12px; }
+.site-logo { height: 26px; width: auto; }
 .site-title-text { display: block; line-height: 1.45; }
 .site-title-ja { display: block; font-size: 16px; font-weight: 700; letter-spacing: .12em; }
 .site-title-affil { display: block; font-family: var(--mincho); font-size: 11px; letter-spacing: .04em; color: var(--color-muted); }
@@ -195,8 +194,8 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .site-header { padding-top: 14px; }
-  .site-title a { gap: 8px; }
-  .site-icon { height: 26px; width: 26px; }
+  .site-title a { gap: 10px; }
+  .site-logo { height: 22px; }
   .site-title-ja { font-size: 15px; }
   .site-title-affil { font-size: 10.5px; }
   .site-nav a { padding: 6px 10px; font-size: 14px; }
