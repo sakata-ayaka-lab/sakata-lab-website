@@ -1,379 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
-
 <head>
   <meta charset="utf-8">
-
-  <!--
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-原則として，許可なしの再配布は禁止させていただきます。
-また，無料でお使いになる場合は，【ＰＲ枠】のリンクは全て削除禁止です。
-（※加工後の削除も禁止させていただいておりますのでご了承ください。）
-PR枠の削除（有料プラン）に関するお問い合わせや，その他ご不明な点は，
-https://www.megapx.com/contact.htmlよりお問い合わせください。
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
--->
-
-  <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
-
-  <title>Sakata Lab.</title>
-  <meta name="Keywords" content="sakataLabAchievements" />
-  <meta name="Description" content="sakataLabAchievements" />
-
-  <link rel="stylesheet" href="css/style.css" />
-
-  <link href="https://fonts.googleapis.com/earlyaccess/sawarabimincho.css" rel="stylesheet" />
-  <link href="https://use.fontawesome.com/releases/v5.9.0/css/all.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研究業績｜坂田研究室（お茶の水女子大学）</title>
+  <meta name="description" content="お茶の水女子大学 理学部 情報科学科 坂田研究室のウェブサイトです。統計物理・統計学・機械学習の融合を通じた研究を行っています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <!-- デザイン案の切り替え（案が決まったら、選んだ CSS を直接読み込む形に置き換える） -->
+  <script src="js/pattern.js"></script>
 </head>
+<body class="page-achievements">
+  <a class="skip-link" href="#main">本文へ移動</a>
 
-<body>
-
-  <header>
-
-    <div class="bg_bl"></div>
-
-
-    <h1><a href="index.html"><img src="img/logo.png" alt="坂田研究室"></a></h1>
-
-
-    <a class="menu_btn">
-      <span class="top"></span>
-      <span class="middle"></span>
-      <span class="bottom"></span>
-    </a>
-
-
-    <nav id="g_navi" class="txt_w">
-      <ul>
-        <li><a href="index.html">Top</a></li>
-        <li><a href="news.html">News</a></li>
-        <li><a href="members.html">Members</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="achievements.html">Achievements</a></li>
-        <li class="contact"><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-      </ul>
-    </nav>
-
+  <header class="site-header">
+    <div class="site-header-inner">
+      <p class="site-title"><a href="index.html"><span class="site-title-ja">坂田研究室</span><span class="site-title-en" lang="en">Sakata Laboratory</span></a></p>
+      <p class="site-affil">お茶の水女子大学 理学部 情報科学科</p>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <ul>
+        <li><a href="index.html"><span class="nav-ja">トップ</span><span class="nav-en">Top</span></a></li>
+        <li><a href="news.html"><span class="nav-ja">お知らせ</span><span class="nav-en">News</span></a></li>
+        <li><a href="members.html"><span class="nav-ja">メンバー</span><span class="nav-en">Members</span></a></li>
+        <li><a href="research.html"><span class="nav-ja">研究内容</span><span class="nav-en">Research</span></a></li>
+        <li><a href="achievements.html" aria-current="page"><span class="nav-ja">研究業績</span><span class="nav-en">Achievements</span></a></li>
+        <li><a href="contact.html"><span class="nav-ja">お問い合わせ</span><span class="nav-en">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
+  <main id="main" class="site-main">
+    <header class="page-header">
+      <p class="page-en" lang="en">Achievements</p>
+      <h1>研究業績</h1>
+    </header>
 
+    <div data-achievements></div>
+    <noscript><p>研究業績を表示するには JavaScript を有効にしてください。</p></noscript>
+  </main>
 
-  <div id="sub_top" class="about">
-    Achievements
-  </div>
-
-  <div class="pankuzu">
-    <ul>
-      <li><a href="index.html"><i class="fas fa-home"></i>TOP</a></li>
-      <li>研究業績</li>
-    </ul>
-  </div>
-
-
-
-  <div class="content">
-
-    <a id="a02" class="ap"></a>
-    <div class="cont_wrap effect">
-      <h2>研究業績</h2>
-
-      <section class="content">
-        <h3 class="heading">論文・査読付き国際会議録 (2020年以降のみ抜粋)</h3>
-        <article>
-          <ul class="member-list">
-              <li>
-                <span class="member-name">
-                  ・<b><a href="https://arxiv.org/abs/2512.17426">
-                      Perfect reconstruction of sparse signals using nonconvexity control and one-step RSB message passing</a></b><br>
-                  　Xiaosi Gu, Ayaka Sakata, and Tomoyuki Obuchi<br>
-                  　Journal of Statistical Mechanics: Theory and Experiment, Volume 2026, Number 9, 2026年9月<br><br>
-                </span>
-              </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://arxiv.org/abs/2510.10693">
-                    High-dimensional learning dynamics of quantized models with straight-through estimator</a></b><br>
-                　Yuma Ichikawa, Shuhei Kashiwamura, and Ayaka Sakata<br>
-                　ICML2026 (Forty-Third International Conference on Machine Learning) <br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://arxiv.org/abs/2501.16226">
-                    The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model</a></b><br>
-                　Kaito Takanami, Takashi Takahashi, and Ayaka Sakata<br>
-                　NeurIPS2025 (The Thirty-Ninth Annual Conference on Neural Information Processing Systems) <br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://arxiv.org/abs/2401.17269">
-                    Effect of Weight Quantization on Learning Models by Typical Case Analysis</a></b><br>
-                　Shuhei Kashiwamura, Ayaka Sakata and Masaaki Imaizumi<br>
-                　2024 IEEE International Symposium on Information Theory (ISIT) <br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.043296">
-                    Evolutionary Shaping of Low-Dimensional Path Facilitates Robust and Plastic Switching Between
-                    Phenotypes</a></b><br>
-                　Ayaka Sakata, Kunihiko Kaneko<br>
-                　Physical Review Research 5(4) 043296, 2023年12月26日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://ieeexplore.ieee.org/document/10124787/">
-                    Decision Theoretic Cutoff and ROC Analysis for Bayesian Optimal Group Testing</a></b><br>
-                　Ayaka Sakata, Yoshiyuki Kabashima<br>
-                　IEEE Transactions on Information Theory 69(9) 5902-5920, 2023年9月<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://iopscience.iop.org/article/10.1088/1751-8121/acb530">
-                    Prediction errors for penalized regressions based on generalized approximate message
-                    passing</a></b><br>
-                　Ayaka Sakata<br>
-                　Journal of Physics A: Mathematical and Theoretical, 2023年1月<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://iopscience.iop.org/article/10.1088/1742-5468/ac1403/meta">
-                    Perfect reconstruction of sparse signals with piecewise continuous nonconvex penalties and
-                    nonconvexity control</a></b><br>
-                　Ayaka Sakata, Tomoyuki Obuchi<br>
-                　Journal of Statistical Mechanics: Theory and Experiment 2021(9) 093401-093401, 2021年9月<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.022110">
-                    Active pooling design in group testing based on Bayesian posterior prediction</a></b><br>
-                　Ayaka Sakata<br>
-                　Physical Review E 103(2) 022110, 2021年2月5日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-
-                ・<b><a href="https://journals.jps.jp/doi/full/10.7566/JPSJ.89.084001?mobileUi=0">Bayesian Inference of
-                    Infected Patients in Group Testing with Prevalence Estimation</a></b><br>
-                　Ayaka Sakata<br>
-                　Journal of the Physical Society of Japan 89(8) 084001-084001, 2020年8月15日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・<b><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.218101">
-                    Dimensional Reduction in Evolving Spin-Glass Model: Correlation of Phenotypic Responses to
-                    Environmental and Mutational Changes</a></b><br>
-                　Ayaka Sakata, Kunihiko Kaneko<br>
-                　Physical Review Letters 124(21) 218101-1-218101-6, 2020年5月26日<br><br>
-              </span>
-            </li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="content">
-        <h3 class="heading">学会・研究会発表 (2025年度のみ抜粋)</h3>
-        <article>
-          <ul class="member-list">
-            *: 発表者, [Oral]: 口頭発表, [Poster]: ポスター発表<br><br>
-            <li>
-              <span class="member-name">
-                ・[Poster] 丹澤春香*, 坂田綾香<br>
-                　<b> スパース性に対するプライバシー保護とノイズ設計 </b><br>
-                　第2回：計算技術による学際的統計解析ワークショップ(ISACT2026)<br>
-                　統計数理研究所, 2026年2月16日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 坂田綾香*，丹澤春香<br>
-                　<b> Objective perturbation 型LASSO における
-                  典型プライバシー性能</b><br>
-                　統計数理研究所 共同利用研究集会「安全なデータ利活用を実現するプライバシー保護技術」<br>
-                　統計数理研究所, 2025年12月11日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] Haruka Tanzawa* and Ayaka Sakata<br>
-                　<b>Data-Adaptive Noise for Private Regression</b><br>
-                　The 13th Conference of the IASC-ARS, <br>
-                　University of Economics Ho Chi Minh City, Vietnam, 4-6 December 2025<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] 藤森寧々*，西川宜彦，髙橋昴，坂田綾香<br>
-                　<b>相関スピングラスにおける西森線とベイズ最適性の考察</b><br>
-                　第28回情報論的学習理論ワークショップ (IBIS2025), <br>
-                　沖縄文化芸術劇場なはーと，2025年11月13日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] 坂田綾香*，丹澤春香<br>
-                　<b>Objective perturbation 下のスパース推定における
-                  推定値分布とプライバシー評価</b><br>
-                　第28回情報論的学習理論ワークショップ (IBIS2025), <br>
-                　沖縄文化芸術劇場なはーと，2025年11月12日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 坂田綾香*<br>
-                　<b>Theoretical Perspectives on the Hidden Structures in Biological Systems</b><br>
-                　第63回 日本生物物理学会年会<br>
-                　奈良県コンベンションセンター, 2025年9月26日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 坂田綾香*<br>
-                　<b>Theoretical Perspectives on the Hidden Structures in Biological Systems</b><br>
-                　第63回 日本生物物理学会年会<br>
-                　奈良県コンベンションセンター, 2025年9月26日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 坂田綾香*，丹澤春香<br>
-                　<b>Objective perturbation型プライバシーLASSOにおける推定値の分布評価</b><br>
-                　日本物理学会 第80回年次大会<br>
-                　広島大学, 2025年9月17日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 藤森寧々*，西川宜彦，髙橋昂，坂田綾香<br>
-                　<b>相互作用に相関をもつスピングラスの平均場理論</b><br>
-                　日本物理学会 第80回年次大会<br>
-                　広島大学, 2025年9月16日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 坂田綾香*，丹澤春香<br>
-                　<b>Objective perturbation型プライバシー LASSOの高次元における典型性能評価</b><br>
-                　2025年度 統計関連学会連合大会<br>
-                　関西大学, 2025年9月10日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 藤森寧々*，西川宜彦，髙橋昴，坂田綾香<br>
-                　<b>相互作用に相関をもつスピングラスの平均場理論</b><br>
-                　東北大学 大学院情報科学研究科大関研セミナー<br>
-                　東北大学, 2025年9月3日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] 丹澤春香*，坂田綾香<br>
-                　<b>スパース性に対するプライバシー保護とノイズ効果</b><br>
-                　統計サマーセミナー2025<br>
-                　琴参閣, 2025年8月4日~8月6日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Oral] 藤森寧々*，西川宜彦，髙橋昴，坂田綾香<br>
-                　<b>相互作用に相関をもつスピングラスの平均場理論</b><br>
-                　第70回 物性若手夏の学校<br>
-                　白浜荘, 2025年8月1日<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] 坂田綾香*, 小渕智之<br>
-                　<b>Nonconvexity annealing under 1-step replica symmetry breaking</b><br>
-                　StatPhys29 Satellite Workshop in Milan,Italy<br>
-                　Bocconi University, 9-11 july 2025<br><br>
-              </span>
-            </li>
-            <li>
-              <span class="member-name">
-                ・[Poster] 藤森寧々*，西川宜彦，髙橋昴，坂田綾香<br>
-                　<b>Mean-field theory of spin glasses with correlated interactions</b><br>
-                　StatPhys29 Satellite Workshop in Milan, Italy<br>
-                　Bocconi University, 9-11 july 2025<br><br>
-              </span>
-            </li>
-          </ul>
-        </article>
-      </section>
-
-    </div><!--/cont_wrap-->
-
-
-  </div><!--/content-->
-
-
-  <footer>
-    <div class="cont_wrap effect">
-
-
-      <div class="f_box lg">
-        <img src="img/logo.png" alt="坂田研究室　ロゴ">
-        <p>お茶の水女子大学　理学部　情報科学科<br>
-          〒112-8610　東京都文京区大塚2-1-1</p>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-about">
+        <p class="footer-title">坂田研究室</p>
+        <p>お茶の水女子大学 理学部 情報科学科<br>〒112-8610 東京都文京区大塚2-1-1</p>
       </div>
-
-      <div class="f_box">
+      <nav class="footer-nav" aria-label="フッターメニュー">
         <ul>
-          <li><a href="index.html">Top</a></li>
-          <li><a href="members.html">Members</a></li>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="news.html">お知らせ</a></li>
+          <li><a href="members.html">メンバー</a></li>
+          <li><a href="research.html">研究内容</a></li>
+          <li><a href="achievements.html">研究業績</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
         </ul>
-      </div>
-
-      <div class="f_box">
-        <ul>
-          <li><a href="news.html">News</a></li>
-          <li class="contact"><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-        </ul>
-      </div>
-
-
-
-    </div><!--/cont_wrap-->
-
-    <address>
-      Copyright (C) Sakata Lab. All Rights Reserved.
-    </address>
-
-    <!--　削除禁止【ＰＲ枠】ここから　-->
-    <!--prno.220309ver3.1-->
-    <div class="box_pr">
-      <ul>
-        <li>Design by <a href="https://www.megapx.com/" title="ホームページ制作・ロゴデザイン：メガピクス" target="_blank">Megapx</a></li>
-        <li>Template by <a href="https://www.s-hoshino.com/" title="HTMLテンプレート配布元：フリー素材屋Hoshino"
-            target="_blank">s-hoshino.com</a>，<a href="https://www.sozai-dx.com/" title="無料素材・フリー素材DX"
-            target="_blank">sozai-dx.com</a></li>
-      </ul>
+      </nav>
+      <p class="copyright"><small>&copy; Sakata Lab., Ochanomizu University</small></p>
     </div>
-    <!--　/削除禁止【ＰＲ枠】ここまで　-->
-
-
   </footer>
 
-
-  <div class="to_top"><a href="#"><i class="fas fa-chevron-up" title="ページトップへ戻る"></i></a></div>
-
-
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-  <script src="js/jquery.inview.min.js"></script>
-  <script src="js/script.js"></script>
-
+  <script src="js/main.js"></script>
 </body>
-
 </html>

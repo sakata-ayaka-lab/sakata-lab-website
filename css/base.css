@@ -1,0 +1,76 @@
+/* どのデザイン案でも共通の土台（リセットと最低限の構造） */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body, h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+
+ul, ol { padding: 0; }
+
+ul[class], ol[class] { list-style: none; }
+
+img, svg { max-width: 100%; height: auto; display: block; }
+
+button { font: inherit; color: inherit; }
+
+a { color: inherit; }
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 1000;
+  padding: 8px 12px;
+  background: #000;
+  color: #fff;
+}
+.skip-link:focus { top: 8px; }
+
+[hidden] { display: none !important; }
+
+.prose p + p { margin-top: 1em; }
+
+.news-item, .paper, .pres { display: block; }
+.news-date, .news-cat, .news-text,
+.paper-title, .paper-authors, .paper-venue,
+.pres-format, .pres-title, .pres-authors, .pres-event, .pres-meta { display: block; }
+
+.news-filter { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.news-filter button { cursor: pointer; }
+
+.load-error { color: #a00; }
+
+/* デザイン案の切り替えボタン（一時的なもの。どの案でも同じ見た目） */
+.pattern-switcher {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 6px;
+  background: rgba(30, 30, 30, .92);
+  color: #fff;
+  font: 12px/1.4 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+}
+.pattern-switcher-label { padding: 0 6px; opacity: .7; }
+.pattern-switcher a {
+  display: flex;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: #fff;
+  text-decoration: none;
+}
+.pattern-switcher a span { opacity: .75; }
+.pattern-switcher a:hover { background: rgba(255, 255, 255, .15); }
+.pattern-switcher a[aria-current] { background: #fff; color: #111; }
+@media (max-width: 480px) {
+  .pattern-switcher a span { display: none; }
+}
+
+.site-nav ul, .footer-nav ul, .breadcrumb ol { list-style: none; }
+.intro-lead { text-wrap: pretty; }

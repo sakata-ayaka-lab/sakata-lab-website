@@ -1,0 +1,201 @@
+{
+  "papers": {
+    "title": "論文・査読付き国際会議録",
+    "note": "2020年以降のみ抜粋",
+    "items": [
+      {
+        "title": "Perfect reconstruction of sparse signals using nonconvexity control and one-step RSB message passing",
+        "url": "https://arxiv.org/abs/2512.17426",
+        "authors": "Xiaosi Gu, Ayaka Sakata, and Tomoyuki Obuchi",
+        "venue": "Journal of Statistical Mechanics: Theory and Experiment, Volume 2026, Number 9, 2026年9月"
+      },
+      {
+        "title": "High-dimensional learning dynamics of quantized models with straight-through estimator",
+        "url": "https://arxiv.org/abs/2510.10693",
+        "authors": "Yuma Ichikawa, Shuhei Kashiwamura, and Ayaka Sakata",
+        "venue": "ICML2026 (Forty-Third International Conference on Machine Learning)"
+      },
+      {
+        "title": "The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model",
+        "url": "https://arxiv.org/abs/2501.16226",
+        "authors": "Kaito Takanami, Takashi Takahashi, and Ayaka Sakata",
+        "venue": "NeurIPS2025 (The Thirty-Ninth Annual Conference on Neural Information Processing Systems)"
+      },
+      {
+        "title": "Effect of Weight Quantization on Learning Models by Typical Case Analysis",
+        "url": "https://arxiv.org/abs/2401.17269",
+        "authors": "Shuhei Kashiwamura, Ayaka Sakata and Masaaki Imaizumi",
+        "venue": "2024 IEEE International Symposium on Information Theory (ISIT)"
+      },
+      {
+        "title": "Evolutionary Shaping of Low-Dimensional Path Facilitates Robust and Plastic Switching Between Phenotypes",
+        "url": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.043296",
+        "authors": "Ayaka Sakata, Kunihiko Kaneko",
+        "venue": "Physical Review Research 5(4) 043296, 2023年12月26日"
+      },
+      {
+        "title": "Decision Theoretic Cutoff and ROC Analysis for Bayesian Optimal Group Testing",
+        "url": "https://ieeexplore.ieee.org/document/10124787/",
+        "authors": "Ayaka Sakata, Yoshiyuki Kabashima",
+        "venue": "IEEE Transactions on Information Theory 69(9) 5902-5920, 2023年9月"
+      },
+      {
+        "title": "Prediction errors for penalized regressions based on generalized approximate message passing",
+        "url": "https://iopscience.iop.org/article/10.1088/1751-8121/acb530",
+        "authors": "Ayaka Sakata",
+        "venue": "Journal of Physics A: Mathematical and Theoretical, 2023年1月"
+      },
+      {
+        "title": "Perfect reconstruction of sparse signals with piecewise continuous nonconvex penalties and nonconvexity control",
+        "url": "https://iopscience.iop.org/article/10.1088/1742-5468/ac1403/meta",
+        "authors": "Ayaka Sakata, Tomoyuki Obuchi",
+        "venue": "Journal of Statistical Mechanics: Theory and Experiment 2021(9) 093401-093401, 2021年9月"
+      },
+      {
+        "title": "Active pooling design in group testing based on Bayesian posterior prediction",
+        "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.103.022110",
+        "authors": "Ayaka Sakata",
+        "venue": "Physical Review E 103(2) 022110, 2021年2月5日"
+      },
+      {
+        "title": "Bayesian Inference of Infected Patients in Group Testing with Prevalence Estimation",
+        "url": "https://journals.jps.jp/doi/full/10.7566/JPSJ.89.084001?mobileUi=0",
+        "authors": "Ayaka Sakata",
+        "venue": "Journal of the Physical Society of Japan 89(8) 084001-084001, 2020年8月15日"
+      },
+      {
+        "title": "Dimensional Reduction in Evolving Spin-Glass Model: Correlation of Phenotypic Responses to Environmental and Mutational Changes",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.124.218101",
+        "authors": "Ayaka Sakata, Kunihiko Kaneko",
+        "venue": "Physical Review Letters 124(21) 218101-1-218101-6, 2020年5月26日"
+      }
+    ]
+  },
+  "presentations": {
+    "title": "学会・研究会発表",
+    "note": "2025年度のみ抜粋",
+    "legend": "*: 発表者　[Oral]: 口頭発表　[Poster]: ポスター発表",
+    "items": [
+      {
+        "format": "Poster",
+        "authors": "丹澤春香*, 坂田綾香",
+        "title": "スパース性に対するプライバシー保護とノイズ設計",
+        "event": "第2回：計算技術による学際的統計解析ワークショップ(ISACT2026)",
+        "venue": "統計数理研究所",
+        "date": "2026年2月16日"
+      },
+      {
+        "format": "Oral",
+        "authors": "坂田綾香*，丹澤春香",
+        "title": "Objective perturbation 型LASSO における 典型プライバシー性能",
+        "event": "統計数理研究所 共同利用研究集会「安全なデータ利活用を実現するプライバシー保護技術」",
+        "venue": "統計数理研究所",
+        "date": "2025年12月11日"
+      },
+      {
+        "format": "Poster",
+        "authors": "Haruka Tanzawa* and Ayaka Sakata",
+        "title": "Data-Adaptive Noise for Private Regression",
+        "event": "The 13th Conference of the IASC-ARS",
+        "venue": "University of Economics Ho Chi Minh City, Vietnam",
+        "date": "4-6 December 2025"
+      },
+      {
+        "format": "Poster",
+        "authors": "藤森寧々*，西川宜彦，髙橋昴，坂田綾香",
+        "title": "相関スピングラスにおける西森線とベイズ最適性の考察",
+        "event": "第28回情報論的学習理論ワークショップ (IBIS2025)",
+        "venue": "沖縄文化芸術劇場なはーと",
+        "date": "2025年11月13日"
+      },
+      {
+        "format": "Poster",
+        "authors": "坂田綾香*，丹澤春香",
+        "title": "Objective perturbation 下のスパース推定における 推定値分布とプライバシー評価",
+        "event": "第28回情報論的学習理論ワークショップ (IBIS2025)",
+        "venue": "沖縄文化芸術劇場なはーと",
+        "date": "2025年11月12日"
+      },
+      {
+        "format": "Oral",
+        "authors": "坂田綾香*",
+        "title": "Theoretical Perspectives on the Hidden Structures in Biological Systems",
+        "event": "第63回 日本生物物理学会年会",
+        "venue": "奈良県コンベンションセンター",
+        "date": "2025年9月26日"
+      },
+      {
+        "format": "Oral",
+        "authors": "坂田綾香*",
+        "title": "Theoretical Perspectives on the Hidden Structures in Biological Systems",
+        "event": "第63回 日本生物物理学会年会",
+        "venue": "奈良県コンベンションセンター",
+        "date": "2025年9月26日"
+      },
+      {
+        "format": "Oral",
+        "authors": "坂田綾香*，丹澤春香",
+        "title": "Objective perturbation型プライバシーLASSOにおける推定値の分布評価",
+        "event": "日本物理学会 第80回年次大会",
+        "venue": "広島大学",
+        "date": "2025年9月17日"
+      },
+      {
+        "format": "Oral",
+        "authors": "藤森寧々*，西川宜彦，髙橋昂，坂田綾香",
+        "title": "相互作用に相関をもつスピングラスの平均場理論",
+        "event": "日本物理学会 第80回年次大会",
+        "venue": "広島大学",
+        "date": "2025年9月16日"
+      },
+      {
+        "format": "Oral",
+        "authors": "坂田綾香*，丹澤春香",
+        "title": "Objective perturbation型プライバシー LASSOの高次元における典型性能評価",
+        "event": "2025年度 統計関連学会連合大会",
+        "venue": "関西大学",
+        "date": "2025年9月10日"
+      },
+      {
+        "format": "Oral",
+        "authors": "藤森寧々*，西川宜彦，髙橋昴，坂田綾香",
+        "title": "相互作用に相関をもつスピングラスの平均場理論",
+        "event": "東北大学 大学院情報科学研究科大関研セミナー",
+        "venue": "東北大学",
+        "date": "2025年9月3日"
+      },
+      {
+        "format": "Poster",
+        "authors": "丹澤春香*，坂田綾香",
+        "title": "スパース性に対するプライバシー保護とノイズ効果",
+        "event": "統計サマーセミナー2025",
+        "venue": "琴参閣",
+        "date": "2025年8月4日~8月6日"
+      },
+      {
+        "format": "Oral",
+        "authors": "藤森寧々*，西川宜彦，髙橋昴，坂田綾香",
+        "title": "相互作用に相関をもつスピングラスの平均場理論",
+        "event": "第70回 物性若手夏の学校",
+        "venue": "白浜荘",
+        "date": "2025年8月1日"
+      },
+      {
+        "format": "Poster",
+        "authors": "坂田綾香*, 小渕智之",
+        "title": "Nonconvexity annealing under 1-step replica symmetry breaking",
+        "event": "StatPhys29 Satellite Workshop in Milan,Italy",
+        "venue": "Bocconi University",
+        "date": "9-11 july 2025"
+      },
+      {
+        "format": "Poster",
+        "authors": "藤森寧々*，西川宜彦，髙橋昴，坂田綾香",
+        "title": "Mean-field theory of spin glasses with correlated interactions",
+        "event": "StatPhys29 Satellite Workshop in Milan, Italy",
+        "venue": "Bocconi University",
+        "date": "9-11 july 2025"
+      }
+    ]
+  }
+}
