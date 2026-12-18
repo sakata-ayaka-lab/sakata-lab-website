@@ -1,11 +1,6 @@
-/* 案A2「論文誌・紺」：A をもとに、今のサイトの紺色を基調にし、見出しとメニューだけゴシック体にした左揃えの誌面 */
+/* 案A2：A をもとに、見出しとメニューだけゴシック体にした左揃えの誌面 */
 
 :root {
-  --paper: #fafbfc;
-  --ink: #1a2744;
-  --muted: #5f6678;
-  --rule: #d6dbe4;
-  --accent: #2d4f8f;
   --gothic: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
 }
 

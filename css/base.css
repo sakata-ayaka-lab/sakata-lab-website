@@ -1,4 +1,19 @@
-/* どのデザイン案でも共通の土台（リセットと最低限の構造） */
+/* どのデザイン案でも共通の土台（配色・リセット・最低限の構造） */
+
+/* 配色（案 1-1「桜鼠と紺」）。色を変えるときはここだけ直す */
+:root {
+  --color-bg: #F2F6F7;        /* 背景 */
+  --color-surface: #FFFFFF;   /* 面（カード・帯） */
+  --color-text: #1A2744;      /* 文字（紺） */
+  --color-muted: #5F6678;     /* 補助文字（日付・注記） */
+  --color-line: #DDE3E8;      /* 線 */
+  --color-link: #8E5470;      /* リンク */
+  --color-soft: #EFE3E8;      /* 淡色（ピンク） */
+  --color-key: #C9A3B3;       /* キーカラー（研究室のピンク） */
+  --color-text-soft: #E3E9F0; /* 紺の淡色（ラベルの背景など） */
+  --color-on-text: #FFFFFF;   /* 紺の上の文字 */
+  --color-on-text-muted: #C9D0DD; /* 紺の上の補助文字 */
+}
 
 *, *::before, *::after { box-sizing: border-box; }
 

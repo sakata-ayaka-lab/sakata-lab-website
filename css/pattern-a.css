@@ -1,11 +1,11 @@
 /* 案A「論文誌」：明朝体・一段組・罫線。学術誌の誌面のような落ち着いた構成 */
 
 :root {
-  --paper: #fbfaf6;
-  --ink: #1f1d1a;
-  --muted: #6d6860;
-  --rule: #d9d4ca;
-  --accent: #8e2f3f;
+  --paper: var(--color-bg);
+  --ink: var(--color-text);
+  --muted: var(--color-muted);
+  --rule: var(--color-line);
+  --accent: var(--color-link);
   --measure: 44rem;
 }
 

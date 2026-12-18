@@ -15,8 +15,8 @@
 
   var PATTERNS = {
     a1: { name: '論文誌', css: ['a'], font: MINCHO },
-    a2: { name: '論文誌・紺', css: ['a', 'a2'], font: MINCHO + '&family=Zen+Kaku+Gothic+New:wght@500;700' },
-    a3: { name: '論文誌・桃', css: ['a', 'a3'], font: 'BIZ+UDPMincho:wght@400;700' },
+    a2: { name: '論文誌・見出しゴシック', css: ['a', 'a2'], font: MINCHO + '&family=Zen+Kaku+Gothic+New:wght@500;700' },
+    a3: { name: '論文誌・UD明朝', css: ['a', 'a3'], font: 'BIZ+UDPMincho:wght@400;700' },
     c1: { name: 'Zen角ゴシック', css: ['c', 'c1'], font: 'Zen+Kaku+Gothic+New:wght@400;500;700' },
     c2: { name: 'BIZ UDゴシック', css: ['c', 'c2'], font: 'BIZ+UDPGothic:wght@400;700' },
     c3: { name: 'IBM Plex Sans', css: ['c', 'c3'], font: 'IBM+Plex+Sans+JP:wght@400;500;700' }

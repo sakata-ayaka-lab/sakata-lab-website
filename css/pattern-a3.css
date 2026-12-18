@@ -1,13 +1,8 @@
-/* 案A3「論文誌・桃」：A をもとに、読みやすさを重視した UD 明朝体と研究室のピンクを使い、C のやわらかさを少し足した誌面 */
+/* 案A3：A をもとに、読みやすさを重視した UD 明朝体を使い、ピンクの帯や罫線で C のやわらかさを少し足した誌面 */
 
 :root {
-  --paper: #ffffff;
-  --ink: #2b2629;
-  --muted: #706670;
-  --rule: #eadfe4;
-  --accent: #9a5f78;
-  --pink: #c9a3b3;
-  --pink-soft: #f6eef1;
+  --pink: var(--color-key);
+  --pink-soft: var(--color-soft);
 }
 
 body {
