@@ -205,6 +205,7 @@ a:hover { color: var(--color-text); }
   .site-title-ja { font-size: 16px; }
   .site-header-inner { grid-template-columns: 1fr auto; gap: 0 12px; padding: 10px 16px; }
   .site-nav { grid-column: 1 / -1; padding: 8px 0 6px; }
+  .js .site-nav { padding: 8px 16px 14px; background: var(--color-surface); border-bottom: 1px solid var(--color-line); }
   .site-nav ul { display: grid; gap: 4px; justify-content: stretch; }
   .site-nav li:first-child { display: block; }
   .site-nav a { padding: 11px 16px; font-size: 15px; border-radius: 10px; }
