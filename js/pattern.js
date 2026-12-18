@@ -24,7 +24,9 @@
   if (!PATTERNS[p]) p = '1';
   try { sessionStorage.setItem('pattern', p); } catch (e) { /* ignore */ }
 
-  document.write('<link rel="stylesheet" href="css/' + PATTERNS[p].css + '.css">');
+  // ?v= は CSS を更新したときにブラウザが古いファイルを使わないようにするための版番号（pattern.js 自身の ?v= と同じ値）
+  var me = document.currentScript && document.currentScript.src.split('?v=')[1];
+  document.write('<link rel="stylesheet" href="css/' + PATTERNS[p].css + '.css' + (me ? '?v=' + me : '') + '">');
 
   document.addEventListener('DOMContentLoaded', function () {
     var box = document.createElement('nav');
