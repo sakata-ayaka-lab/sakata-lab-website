@@ -109,9 +109,7 @@ a:hover { text-decoration-thickness: 2px; }
   border-bottom: 1px dotted var(--color-line);
 }
 .news-date { font-size: 15px; color: var(--color-muted); font-variant-numeric: tabular-nums; }
-.news-cat { grid-column: 2; font-size: 12px; font-weight: 500; color: var(--color-link); }
-.news-cat::before { content: "〔"; }
-.news-cat::after { content: "〕"; }
+.news-cat { grid-column: 2; margin-bottom: 4px; }
 .news-text { grid-column: 2; }
 .news-year + .news-year { margin-top: 40px; }
 .news-year-title { font-size: 20px; font-weight: 700; border-bottom: 1px solid var(--color-text); margin-bottom: 4px; }

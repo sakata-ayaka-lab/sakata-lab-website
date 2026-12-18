@@ -10,6 +10,9 @@
   --color-link: #8E5470;      /* リンク */
   --color-soft: #EFE3E8;      /* 淡色（ピンク） */
   --color-key: #C9A3B3;       /* キーカラー（研究室のピンク） */
+  --color-text-soft: #E3E7EF; /* 紺の淡色（ラベルの背景） */
+  --color-on-text: #FFFFFF;   /* 紺の上の文字 */
+  --color-on-text-muted: #C9D0DD; /* 紺の上の補助文字 */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -55,3 +58,43 @@ a { color: inherit; }
 
 .site-nav ul, .footer-nav ul, .breadcrumb ol { list-style: none; }
 .intro-lead { text-wrap: pretty; word-break: auto-phrase; }
+
+/* お知らせの種類ラベル（丸いタグ） */
+.news-cat {
+  justify-self: start;
+  align-self: start;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.9;
+  white-space: nowrap;
+  border: 1px solid var(--color-line);
+  color: var(--color-muted);
+  background: var(--color-surface);
+}
+.cat-invited { background: var(--color-key); border-color: var(--color-key); color: var(--color-text); }
+.cat-talk { background: var(--color-soft); border-color: var(--color-soft); color: var(--color-link); }
+.cat-accepted { background: var(--color-text); border-color: var(--color-text); color: var(--color-on-text); }
+.cat-preprint { background: var(--color-text-soft); border-color: var(--color-text-soft); color: var(--color-text); }
+.cat-award { background: var(--color-link); border-color: var(--color-link); color: var(--color-on-text); }
+
+/* デザイン案の切り替えボタン（一時的なもの。どの案でも同じ見た目） */
+.pattern-switcher {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 6px;
+  background: rgba(30, 30, 30, .92);
+  color: #fff;
+  font: 12px/1.4 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+}
+.pattern-switcher-label { padding: 0 6px; opacity: .7; }
+.pattern-switcher a { padding: 4px 10px; border-radius: 4px; color: #fff; text-decoration: none; }
+.pattern-switcher a:hover { background: rgba(255, 255, 255, .15); }
+.pattern-switcher a[aria-current] { background: #fff; color: #111; }
