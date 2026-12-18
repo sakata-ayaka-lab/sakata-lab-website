@@ -1,5 +1,0 @@
-/* 案C1：C のデザインのまま、フォントを Zen 角ゴシック（すっきりした角ゴシック）にする */
-body {
-  font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
-  letter-spacing: .03em;
-}

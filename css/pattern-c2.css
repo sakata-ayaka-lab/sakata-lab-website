@@ -1,6 +1,0 @@
-/* 案C2：C のデザインのまま、フォントを BIZ UD ゴシック（読みやすさを重視したユニバーサルデザインのフォント）にする */
-body {
-  font-family: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic", sans-serif;
-  letter-spacing: .02em;
-  line-height: 1.9;
-}

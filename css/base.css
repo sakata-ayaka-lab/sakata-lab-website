@@ -1,18 +1,15 @@
-/* どのデザイン案でも共通の土台（配色・リセット・最低限の構造） */
+/* 共通の土台（配色・リセット・最低限の構造） */
 
-/* 配色（案 1-1「桜鼠と紺」）。色を変えるときはここだけ直す */
+/* 配色（桜鼠と紺。背景はグレーピンク）。色を変えるときはここだけ直す */
 :root {
-  --color-bg: #F2F6F7;        /* 背景 */
-  --color-surface: #FFFFFF;   /* 面（カード・帯） */
+  --color-bg: #F5F1F2;        /* 背景（グレーピンク） */
+  --color-surface: #FFFFFF;   /* 面 */
   --color-text: #1A2744;      /* 文字（紺） */
-  --color-muted: #5F6678;     /* 補助文字（日付・注記） */
-  --color-line: #DDE3E8;      /* 線 */
+  --color-muted: #66606A;     /* 補助文字（日付・注記） */
+  --color-line: #E2D9DC;      /* 線 */
   --color-link: #8E5470;      /* リンク */
   --color-soft: #EFE3E8;      /* 淡色（ピンク） */
   --color-key: #C9A3B3;       /* キーカラー（研究室のピンク） */
-  --color-text-soft: #E3E9F0; /* 紺の淡色（ラベルの背景など） */
-  --color-on-text: #FFFFFF;   /* 紺の上の文字 */
-  --color-on-text-muted: #C9D0DD; /* 紺の上の補助文字 */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -55,38 +52,6 @@ a { color: inherit; }
 .news-filter button { cursor: pointer; }
 
 .load-error { color: #a00; }
-
-/* デザイン案の切り替えボタン（一時的なもの。どの案でも同じ見た目） */
-.pattern-switcher {
-  position: fixed;
-  right: 8px;
-  bottom: 8px;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  padding: 4px;
-  border-radius: 6px;
-  background: rgba(30, 30, 30, .92);
-  color: #fff;
-  font: 12px/1.4 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", sans-serif;
-}
-.pattern-switcher-label { padding: 0 6px; opacity: .7; }
-.pattern-switcher a {
-  display: flex;
-  gap: 4px;
-  padding: 4px 8px;
-  border-radius: 4px;
-  color: #fff;
-  text-decoration: none;
-}
-.pattern-switcher-group { display: flex; gap: 2px; padding: 0 4px; border-left: 1px solid rgba(255, 255, 255, .25); }
-.pattern-switcher-name { padding: 0 8px; border-left: 1px solid rgba(255, 255, 255, .25); }
-.pattern-switcher a:hover { background: rgba(255, 255, 255, .15); }
-.pattern-switcher a[aria-current] { background: #fff; color: #111; }
-@media (max-width: 480px) {
-  .pattern-switcher-label, .pattern-switcher-name { display: none; }
-}
 
 .site-nav ul, .footer-nav ul, .breadcrumb ol { list-style: none; }
 .intro-lead { text-wrap: pretty; word-break: auto-phrase; }
