@@ -35,7 +35,9 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 auto;
   border-bottom: 2px solid var(--color-text);
 }
-.site-title a { color: var(--color-text); text-decoration: none; display: inline-block; }
+.site-title a { color: var(--color-text); text-decoration: none; display: inline-flex; align-items: center; gap: 16px; }
+.site-logo { height: 52px; width: auto; }
+.site-title-text { display: block; }
 .site-title-ja { display: block; font-size: 26px; font-weight: 700; letter-spacing: .14em; }
 .site-title-en { display: block; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--color-muted); }
 .site-affil { margin-top: 6px; font-size: 13px; color: var(--color-muted); }
@@ -192,7 +194,8 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .site-header { padding-top: 28px; }
-  .site-title-ja { font-size: 24px; }
+  .site-title-ja { font-size: 22px; }
+  .site-logo { height: 40px; }
   .site-nav a { padding: 6px 10px; font-size: 14px; }
   .intro-lead { font-size: 18px; }
   .news-item { grid-template-columns: 1fr; }
