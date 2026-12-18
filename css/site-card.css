@@ -42,6 +42,7 @@ a:hover { color: var(--color-text); }
 /* ロゴと「坂田研究室」を 1 行にまとめ、右にメニューを置く */
 .site-title a { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-text); }
 .site-logo { height: 28px; width: auto; }
+.site-icon { display: none; }
 .site-title-ja { font-size: 17px; font-weight: 700; letter-spacing: .1em; }
 .site-title-affil { display: none; }
 .site-nav ul { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
