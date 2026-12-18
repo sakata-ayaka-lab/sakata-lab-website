@@ -1,0 +1,59 @@
+# 確認用プレビューを GitHub Pages に公開する
+# - renewal ブランチがあれば renewal を、なければ main を公開する
+# - リポジトリのファイルは変えず、公開するときだけ「検索エンジンに載せない」設定と
+#   「確認用プレビュー」の表示を足す（大学サーバーにアップロードする main の中身には影響しない）
+name: Preview (GitHub Pages)
+
+on:
+  push:
+    branches: [main, renewal]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Choose branch
+        id: pick
+        run: |
+          if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}" renewal > /dev/null; then
+            echo "ref=renewal" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=main" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.pick.outputs.ref }}
+          path: site
+
+      - name: Mark as preview
+        working-directory: site
+        env:
+          REF: ${{ steps.pick.outputs.ref }}
+        run: |
+          rm -rf .git .github .DS_Store
+          find . -name '*.html' -print0 | xargs -0 sed -i \
+            -e 's#<head>#<head>\n<meta name="robots" content="noindex, nofollow">#' \
+            -e "s#<body>#<body>\n<div style=\"position:fixed;bottom:8px;left:8px;z-index:99999;padding:4px 10px;border-radius:4px;background:\#333;color:\#fff;font:12px/1.6 sans-serif;opacity:.85;pointer-events:none\">確認用プレビュー（${REF}）</div>#"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
