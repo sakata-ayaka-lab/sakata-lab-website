@@ -65,12 +65,13 @@ a { color: inherit; }
   color: #fff;
   text-decoration: none;
 }
-.pattern-switcher a span { opacity: .75; }
+.pattern-switcher-group { display: flex; gap: 2px; padding: 0 4px; border-left: 1px solid rgba(255, 255, 255, .25); }
+.pattern-switcher-name { padding: 0 8px; border-left: 1px solid rgba(255, 255, 255, .25); }
 .pattern-switcher a:hover { background: rgba(255, 255, 255, .15); }
 .pattern-switcher a[aria-current] { background: #fff; color: #111; }
 @media (max-width: 480px) {
-  .pattern-switcher a span { display: none; }
+  .pattern-switcher-label, .pattern-switcher-name { display: none; }
 }
 
 .site-nav ul, .footer-nav ul, .breadcrumb ol { list-style: none; }
-.intro-lead { text-wrap: pretty; }
+.intro-lead { text-wrap: pretty; word-break: auto-phrase; }

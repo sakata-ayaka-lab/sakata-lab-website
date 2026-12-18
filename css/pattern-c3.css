@@ -1,0 +1,6 @@
+/* 案C3：C のデザインのまま、フォントを IBM Plex Sans JP（英数字が端正で、理工系らしいフォント）にする */
+body {
+  font-family: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  letter-spacing: .01em;
+}
+.site-title-ja, .intro-title-ja, .page-header h1 { letter-spacing: .06em; }
