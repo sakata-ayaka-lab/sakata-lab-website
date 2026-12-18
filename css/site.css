@@ -198,7 +198,7 @@ a:hover { text-decoration-thickness: 2px; }
   .site-logo { height: 22px; }
   .site-title-text { padding-left: 10px; }
   .site-title-ja { font-size: 15px; }
-  .site-title-affil { font-size: 10.5px; }
+  .site-title-affil { font-size: 11px; }
   .site-header-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; }
   .site-title { padding-bottom: 12px; }
   .menu-toggle { margin-bottom: 12px; }

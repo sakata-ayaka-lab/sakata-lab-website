@@ -158,3 +158,25 @@ a { color: inherit; }
     transition: opacity .2s, transform .2s;
   }
 }
+
+/* ---- 細部の調整（両案共通） */
+/* 見出しは言葉の途中で折り返さない */
+h1, h2, h3, .section-head h2 { text-wrap: balance; word-break: auto-phrase; }
+/* ひとかたまりで折り返したい語句 */
+.nw { display: inline-block; }
+/* 「（2020年以降のみ抜粋）」などの注記は途中で割らず、まとめて次の行へ送る */
+.section-note { display: inline-block; }
+/* <small> で小さくなりすぎないようにする */
+.copyright small { font-size: inherit; }
+/* キーボード操作のときの枠 */
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; border-radius: 2px; }
+.menu-toggle { -webkit-tap-highlight-color: transparent; }
+@media (max-width: 600px) {
+  .js .menu-toggle { font-size: 11px; min-width: 44px; min-height: 44px; justify-content: center; }
+}
+/* 動きを減らす設定の人には、メニューをアニメーションさせない */
+@media (prefers-reduced-motion: reduce) {
+  .site-nav, .menu-toggle-icon, .menu-toggle-icon::before, .menu-toggle-icon::after { transition: none !important; }
+}
+/* デザイン案の切り替え（確認用）がページ最下部の文字に重ならないようにする */
+body:has(.pattern-switcher) .copyright { margin-bottom: 56px; }
