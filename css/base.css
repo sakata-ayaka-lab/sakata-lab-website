@@ -99,3 +99,43 @@ a { color: inherit; }
 .pattern-switcher a, .pattern-switcher a:hover, .pattern-switcher a:focus { padding: 4px 10px; border-radius: 4px; color: #fff; text-decoration: none; }
 .pattern-switcher a:hover { background: rgba(255, 255, 255, .2); }
 .pattern-switcher a[aria-current], .pattern-switcher a[aria-current]:hover { background: #fff; color: #111; }
+
+/* ---- スマホ幅のメニュー（ハンバーガーメニュー）
+   JS が動かないときは、ボタンを出さずにメニューをそのまま表示する */
+.menu-toggle { display: none; }
+@media (max-width: 600px) {
+  .js .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 4px;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+    font: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    cursor: pointer;
+  }
+  .menu-toggle-icon,
+  .menu-toggle-icon::before,
+  .menu-toggle-icon::after {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+    background: currentColor;
+    transition: transform .2s, background-color .2s;
+  }
+  .menu-toggle-icon { position: relative; margin: 6px 0; }
+  .menu-toggle-icon::before,
+  .menu-toggle-icon::after { content: ""; position: absolute; left: 0; }
+  .menu-toggle-icon::before { top: -7px; }
+  .menu-toggle-icon::after { top: 7px; }
+  .menu-toggle[aria-expanded="true"] .menu-toggle-icon { background: transparent; }
+  .menu-toggle[aria-expanded="true"] .menu-toggle-icon::before { transform: translateY(7px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] .menu-toggle-icon::after { transform: translateY(-7px) rotate(-45deg); }
+  .js .site-nav:not(.is-open) { display: none; }
+}

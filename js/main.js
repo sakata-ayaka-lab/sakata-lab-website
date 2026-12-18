@@ -7,6 +7,24 @@
 (function () {
   'use strict';
 
+  // スマホ幅のメニュー（ハンバーガーメニュー）の開け閉め
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('site-nav');
+  if (toggle && nav) {
+    var label = toggle.querySelector('.menu-toggle-label');
+    var setOpen = function (open) {
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      nav.classList.toggle('is-open', open);
+      if (label) label.textContent = open ? '閉じる' : 'メニュー';
+    };
+    toggle.addEventListener('click', function () {
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) { setOpen(false); toggle.focus(); }
+    });
+  }
+
   var CATEGORY_CLASS = {
     '講演': 'talk',
     '招待講演': 'invited',

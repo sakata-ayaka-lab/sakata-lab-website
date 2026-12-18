@@ -199,7 +199,14 @@ a:hover { text-decoration-thickness: 2px; }
   .site-title-text { padding-left: 10px; }
   .site-title-ja { font-size: 15px; }
   .site-title-affil { font-size: 10.5px; }
-  .site-nav a { padding: 6px 10px; font-size: 14px; }
+  .site-header-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+  .site-title { padding-bottom: 12px; }
+  .menu-toggle { margin-bottom: 12px; }
+  .site-nav { grid-column: 1 / -1; margin-top: 0; }
+  .site-nav ul { display: block; }
+  .site-nav li + li { border-top: 1px solid var(--color-line); }
+  .site-nav a, .site-nav li:first-child a { padding: 13px 4px; font-size: 15px; }
+  .site-nav a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--color-link); padding-left: 14px; color: var(--color-link); }
   .intro-lead { font-size: 18px; }
   .news-item { grid-template-columns: 1fr; }
   .news-cat, .news-text { grid-column: 1; }
