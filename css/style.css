@@ -64,14 +64,14 @@ li {
 }
 
 a {
-	color: #0099CC;
+	color: #1A2744;
 	-webkit-transition: 0.2s linear;
 	-moz-transition: 0.2s linear;
 	transition: 0.2s linear;
 }
 
 a:hover {
-	color: #00CCCC;
+	color: #C9A3B3;
 	text-decoration: none;
 }
 
@@ -122,7 +122,7 @@ header h1 a img {
 }
 
 .pankuzu {
-	background-color: #15394A;
+	background-color: #1A2744;
 	font-size: 14px;
 	line-height: 30px;
 	color: #EEE;
@@ -256,7 +256,7 @@ header h1 a img {
 	margin-bottom: 20px;
 	border-bottom-width: 1px;
 	border-bottom-style: dotted;
-	border-bottom-color: #15394A;
+	border-bottom-color: #1A2744;
 	font-weight: normal;
 	letter-spacing: 1px;
 	color: #111;
@@ -271,13 +271,13 @@ header h1 a img {
 
 .content h2 i {
 	padding: 10px;
-	color: #71F0BD;
+	color: #C9A3B3;
 }
 
 .content h2 span {
 	font-family: "游ゴシック", "Yu Gothic", YuGothic, "ヒラギノ角ゴ ProN W3", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, Osaka, "ＭＳ ゴシック", "MS Gothic", sans-serif;
 	font-size: 24px;
-	color: #42CBE3;
+	color: #1A2744;
 	font-weight: bold;
 	letter-spacing: 0.1em;
 }
@@ -299,7 +299,7 @@ header h1 a img {
 	padding-bottom: 15px;
 	padding-left: 44px;
 	font-weight: normal;
-	color: #2E94AD;
+	color: #1A2744;
 	font-family: "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "游明朝", YuMincho, "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝", "MS PMincho", serif;
 	clear: both;
 	letter-spacing: 0.05em;
@@ -312,7 +312,7 @@ header h1 a img {
 	position: absolute;
 	top: 20px;
 	left: 20px;
-	background-color: #82CCD5;
+	background-color: #C9A3B3;
 	content: '';
 }
 
@@ -325,10 +325,10 @@ header h1 a img {
 
 .content h4 {
 	font-size: 20px;
-	color: #597E84;
+	color: #1A2744;
 	border-bottom-width: 1px;
 	border-bottom-style: dotted;
-	border-bottom-color: #ADC4C7;
+	border-bottom-color: #D6BDC8;
 	letter-spacing: 0.1em;
 	padding: 10px;
 	font-weight: bold;
@@ -397,6 +397,13 @@ header h1 a img {
 	background-color: #C9A3B3;
 }
 
+.content .ul_news li span.i_con.cl3 {
+	background-color: #A3AAC9;
+}
+
+.content .ul_news li span.i_con.cl4 {
+	background-color: #B56486;
+}
 
 .img_center {
 	display: block;
@@ -505,12 +512,12 @@ a.ap {
 -------------------------------------------*/
 .btn_cnt a {
 	font-size: 16px;
-	color: #FFF;
+	color: #FFF !important;
 	text-align: center;
 	text-decoration: none;
 	display: block;
 	width: 240px;
-	background-color: #DAA7B5;
+	background-color: #C9A3B3;
 	margin-top: 20px;
 	margin-right: auto;
 	margin-bottom: 30px;
@@ -530,8 +537,8 @@ a.ap {
 }
 
 .btn_cnt a:hover {
-	color: #DAA7B5;
-	background-color: #FFF;
+	background-color: #1A2744;
+	color: #FFF !important;
 }
 
 .btn_cnt.rt a {
@@ -574,15 +581,13 @@ a.ap {
 -------------------------------------------*/
 
 footer {
-	background-color: #DCE7E9;
-	color: #345;
+	background-color: #1A2744;
+	color: #FFF;
 	clear: both;
 	width: 100%;
 	display: block;
 	padding-top: 20px;
-	border-bottom-width: 20px;
-	border-bottom-style: solid;
-	border-bottom-color: #D2E1E3;
+	border-bottom: 20px solid #121A2E;
 }
 
 footer .cont_wrap {
@@ -630,7 +635,7 @@ footer .cont_wrap ul li a {
 	display: block;
 	text-decoration: none;
 	font-size: 13px;
-	color: #555;
+	color: #E0E0E0;
 }
 
 footer .cont_wrap ul li.contact a {
@@ -656,8 +661,8 @@ footer .cont_wrap ul li a::before {
 }
 
 footer .cont_wrap ul li a:hover {
-	color: #111;
-	background-color: #FFF;
+	color: #FFF;
+	background-color: rgba(255, 255, 255, 0.1);
 }
 
 address {
@@ -667,6 +672,7 @@ address {
 	padding: 20px;
 	text-align: center;
 	letter-spacing: 1px;
+	color: #AAA;
 }
 
 footer .box_pr {
@@ -675,9 +681,9 @@ footer .box_pr {
 	display: block;
 	text-align: center;
 	font-size: 10px;
-	color: #55838A;
+	color: #7A8BA8;
 	letter-spacing: 1px;
-	background-color: #D2E1E3;
+	background-color: #121A2E;
 	padding-top: 18px;
 	line-height: 22px;
 }
@@ -688,7 +694,7 @@ footer .box_pr {
 }
 
 .box_pr ul li a {
-	color: #55838A;
+	color: #7A8BA8;
 }
 
 
@@ -1018,6 +1024,7 @@ PCグローバルナビ
 		margin-left: 200px;
 		display: block !important;
 		z-index: 1000;
+		color: #1A2744 !important;
 	}
 
 	#g_navi ul li {
@@ -1054,7 +1061,7 @@ PCグローバルナビ
 	}
 
 	#g_navi li a:hover::before {
-		background-color: rgba(218, 167, 181, 1);
+		background-color: #C9A3B3 !important;
 		top: 0px;
 		width: 80%;
 		left: 10%;
@@ -1065,7 +1072,7 @@ PCグローバルナビ
 	}
 
 	#g_navi.txt_w li a {
-		color: #FFF;
+		color: #1A2744 !important;
 	}
 
 	header.fixed #g_navi.txt_w li a {
@@ -1127,6 +1134,26 @@ PCグローバルナビ
 
 	#sub_top.about {
 		background-image: url(../img/sub_top_about.jpg);
+	}
+
+	#sub_top.member {
+		background-image: url(../img/sub_top_member.jpg);
+	}
+
+	#sub_top.undergrad_works {
+		background-image: url(../img/sub_top_undergrad.png);
+	}
+
+	#sub_top.master_works {
+		background-image: url(../img/sub_top_master.png);
+	}
+
+	#sub_top.pi_works {
+		background-image: url(../img/sub_top_pi.png);
+	}
+
+	#sub_top.for_undergrads {
+		background-image: url(../img/sub_top_for_undergrads.png);
 	}
 
 	.no_pc {
@@ -1246,7 +1273,7 @@ PCグローバルナビ
 	}
 
 	.menu_btn.opened span {
-		background-color: #7BC;
+		background-color: #1A2744;
 	}
 
 	.menu_btn.opened span.middle {
@@ -1389,7 +1416,13 @@ PCグローバルナビ
 	#sub_top.about {
 		background-image: url(../img/sub_top_about_sp.jpg);
 	}
-
+	
+	#sub_top.member {
+		background-image: url(../img/sub_top_member_sp.jpg);
+	}
+	#sub_top.for_undergrads {
+		background-image: url(../img/sub_top_for_undergrads_sp.png);
+	}
 
 	/*
 フッター
@@ -1884,7 +1917,7 @@ dl.faq dd::before {
 }
 
 .works_list li a:hover {
-	opacity: 0.8;
+	color: #A58FAB;
 }
 
 /* 事例の題名 */
@@ -1918,6 +1951,10 @@ dl.faq dd::before {
 	color: #111;
 	margin: 0;
 	font-size: 16px;
+}
+
+.work-description p {
+	margin: 0 0 0.6em 0;
 }
 
 .g_list li {
@@ -2138,3 +2175,145 @@ Facebook
 	}
 
 }
+
+/* 研究室名 */
+.lab-title {
+	font-size: 1.2em;
+	margin-bottom: 20px;
+	border-bottom: 2px solid #ccc;
+	padding-bottom: 5px;
+}
+
+/* 研究紹介ページスマホ表示用 */
+@media screen and (max-width: 960px) {
+	.works_list li {
+		width: 100% !important;
+		float: none !important;
+		display: block !important;
+		padding: 0 15px 30px !important;
+		margin-bottom: 20px !important;
+		border-bottom: 1px solid #ddd;
+	}
+
+	.works_list .work-body {
+		display: block !important;
+	}
+
+	.works_list .work-body img {
+		width: 100% !important;
+		max-width: 400px !important;
+		height: auto !important;
+		margin: 0 auto 15px !important;
+		display: block;
+		object-fit: cover;
+	}
+
+	#sub_top {
+		font-size: 20px !important;
+		height: 160px !important;
+		padding-top: 90px !important;
+		background-attachment: scroll !important;
+	}
+
+	.work-description a {
+		display: inline-block;
+		background: #f9f9f9;
+		border: 1px solid #eee;
+		padding: 5px 10px;
+		margin: 5px 0;
+		border-radius: 4px;
+		font-size: 14px;
+		word-break: break-all;
+		text-decoration: none;
+	}
+
+	.content p {
+		margin: 10px 15px !important;
+	}
+}
+
+#g_navi li.contact a,
+footer .cont_wrap ul li.contact a {
+	background-color: #C9A3B3 !important;
+	color: #FFF !important;
+	border: 1px solid #C9A3B3 !important;
+	border-radius: 4px;
+	transition: 0.3s ease;
+	text-align: center;
+	text-decoration: none;
+}
+
+#g_navi li.contact a:hover,
+footer .cont_wrap ul li.contact a:hover {
+	background-color: #FFF !important;
+	color: #C9A3B3 !important;
+	border: 1px solid #C9A3B3 !important;
+}
+
+/* --- Newsページスマホ表示用 --- */
+@media screen and (max-width: 767px) {
+	.ul_news li {
+		display: block !important;
+		padding: 20px 15px !important;
+		border-bottom: 1px dotted #ccc;
+	}
+
+	.ul_news li span.date {
+		display: inline-block;
+		font-size: 13px;
+		margin-bottom: 5px;
+		margin-right: 10px;
+	}
+
+	.ul_news li span.i_con {
+		display: inline-block;
+		font-size: 11px;
+		padding: 2px 8px;
+		vertical-align: middle;
+		margin-bottom: 5px;
+	}
+
+	.ul_news .news-text {
+		display: block;
+		padding: 5px 0 0 0 !important;
+		line-height: 1.6;
+		font-size: 15px;
+	}
+
+	.ul_news .news-text a {
+		display: inline-block;
+		padding: 2px 0;
+	}
+}
+
+/* numbered ol を強制的に復活させる */
+ol.numbered {
+    margin-left: 2em;
+    padding-left: 0;
+}
+
+ol.numbered li {
+    list-style-type: decimal !important;
+    display: list-item;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 0.3em;
+    border-bottom: none !important;
+}
+
+.research_points li {
+    display: block;       /* 横並び禁止 */
+    width: 100%;          /* 横幅いっぱいに */
+    margin-bottom: 2em;   /* ブロック間の余白 */
+}
+
+.research_points .work-body {
+    display: block;
+    width: 100%;
+}
+
+.research_points .work-description {
+    display: block;
+    margin-bottom: 1em;
+}
+
