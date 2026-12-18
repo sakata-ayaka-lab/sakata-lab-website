@@ -1,0 +1,3 @@
+# 「New issue」を押したときに並ぶフォームの設定
+# 空の Issue（フォームを使わない普通の Issue）も作れるようにしておく
+blank_issues_enabled: true

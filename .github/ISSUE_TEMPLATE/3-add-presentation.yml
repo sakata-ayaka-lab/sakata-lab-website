@@ -1,0 +1,88 @@
+name: 学会発表を追加
+description: 研究業績の「学会・研究会発表」に 1 件追加します。お知らせにも同時に載せられます（送信すると自動で PR が作られます）
+title: "学会発表を追加"
+labels: ["フォーム:学会発表"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        入力して「Create」を押すと、自動で PR（変更の提案）が作られます。PR が承認・マージされるとサイトに反映されます。
+        - すでにある発表の修正・削除はこのフォームではできません。管理者に連絡してください。
+        - 前の発表を後から入力しても、発表日の順に自動で正しい位置に並びます。
+  - type: dropdown
+    id: format
+    attributes:
+      label: 形式
+      options:
+        - 口頭発表
+        - ポスター発表
+        - 招待講演
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: 著者
+      description: 発表者の名前のすぐ後ろに * を付けてください
+      placeholder: "丹澤春香*, 坂田綾香"
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: タイトル
+    validations:
+      required: true
+  - type: input
+    id: event
+    attributes:
+      label: 学会・研究会名
+      placeholder: "第28回情報論的学習理論ワークショップ (IBIS2025)"
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: 会場
+      placeholder: "沖縄文化芸術劇場なはーと"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 発表日
+      description: 年-月-日 の形で入力（半角）
+      placeholder: "2025-11-13"
+    validations:
+      required: true
+  - type: input
+    id: date_end
+    attributes:
+      label: 最終日（任意）
+      description: 何日間かある学会で、期間を表示したいときだけ。年-月-日
+      placeholder: "2025-11-15"
+  - type: checkboxes
+    id: add_news
+    attributes:
+      label: お知らせにも載せる
+      options:
+        - label: お知らせにも 1 件追加する（「○○にて，□□が口頭発表しました」の形で自動で作ります）
+  - type: input
+    id: news_name
+    attributes:
+      label: お知らせに書く発表者名（お知らせにも載せるとき）
+      description: 名字だけでよいです。空欄なら、著者のうち * の付いた人の名前をそのまま使います。
+      placeholder: "坂田"
+  - type: input
+    id: event_url
+    attributes:
+      label: 学会ページの URL（任意）
+      description: お知らせの学会名にリンクが付きます
+      placeholder: "https://ibisml.org/ibis2025/"
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 公開してよい内容であることを確認しました
+          required: true

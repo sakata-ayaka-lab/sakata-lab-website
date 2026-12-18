@@ -1,0 +1,80 @@
+name: 論文を追加
+description: 研究業績の「論文・査読付き国際会議録」に 1 件追加します（送信すると自動で PR が作られます）
+title: "論文を追加"
+labels: ["フォーム:論文"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        入力して「Create」を押すと、自動で PR（変更の提案）が作られます。PR が承認・マージされるとサイトに反映されます。
+        - すでにある論文の修正・削除はこのフォームではできません。管理者に連絡してください。
+        - 公開年月の順に、自動で正しい位置に並びます。
+  - type: input
+    id: title
+    attributes:
+      label: タイトル
+      placeholder: "Perfect reconstruction of sparse signals using ..."
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: 著者
+      description: 論文に書かれているとおりに
+      placeholder: "Xiaosi Gu, Ayaka Sakata, and Tomoyuki Obuchi"
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: 掲載先
+      description: 雑誌名・巻・号・ページ、または会議名（年月は下の欄に入れるので、ここには書かない）
+      placeholder: "Journal of Statistical Mechanics: Theory and Experiment, Volume 2026, Number 9"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 公開年月
+      description: 年-月 の形で入力（半角）。掲載先のあとに「2026年9月」のように表示し、並べ替えにも使います。
+      placeholder: "2026-09"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 論文の URL（任意）
+      description: 論文ページや arXiv。タイトルにリンクが付きます。
+      placeholder: "https://arxiv.org/abs/..."
+  - type: checkboxes
+    id: add_news
+    attributes:
+      label: お知らせにも載せる
+      options:
+        - label: お知らせにも 1 件追加する（下の 3 つの欄を使います）
+  - type: dropdown
+    id: news_category
+    attributes:
+      label: お知らせの種類（お知らせにも載せるとき）
+      options:
+        - 論文採択
+        - 論文公開
+  - type: textarea
+    id: news_text
+    attributes:
+      label: お知らせの文章（任意）
+      description: 空欄なら「論文「タイトル」が掲載先に採択されました」「論文「タイトル」を公開しました」の形で自動で作ります。文章全体に論文の URL のリンクが付きます。
+      placeholder: "修士2年の丹澤さんとの共同研究がISITA2026に採択されました"
+  - type: input
+    id: news_date
+    attributes:
+      label: お知らせの日付（任意）
+      description: 年-月-日。空欄なら、このフォームを送信した日になります。
+      placeholder: "2026-12-18"
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 公開してよい内容であることを確認しました
+          required: true

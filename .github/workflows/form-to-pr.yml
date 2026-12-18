@@ -1,0 +1,111 @@
+# Issue フォーム（お知らせ・論文・学会発表）が送信されたら、data/ の JSON に追加する PR を自動で作る。
+#
+# - 研究室のメンバー（リポジトリのメンバー・コラボレーター）からの投稿だけ受け付ける。
+# - 入力に問題があれば PR は作らず、直し方を Issue にコメントする。Issue を編集して直すと、もう一度動く。
+# - PR がマージされると、もとの Issue は自動で閉じる（PR の説明に "Closes #番号" を書いている）。
+#
+# Issue の本文やタイトルは誰でも書ける文字なので、run: のコマンドに ${{ }} で直接埋め込まない。
+# 必要なものは環境変数かファイルで渡す。
+name: Form to PR
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: form-to-pr-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  form-to-pr:
+    if: >-
+      github.event.issue.state == 'open' && (
+        contains(github.event.issue.labels.*.name, 'フォーム:お知らせ') ||
+        contains(github.event.issue.labels.*.name, 'フォーム:論文') ||
+        contains(github.event.issue.labels.*.name, 'フォーム:学会発表'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+      ASSOC: ${{ github.event.issue.author_association }}
+      BRANCH: form/issue-${{ github.event.issue.number }}
+    steps:
+      - name: 研究室のメンバーからの投稿か確認
+        id: member
+        run: |
+          case "$ASSOC" in
+            OWNER|MEMBER|COLLABORATOR) echo "ok=true" >> "$GITHUB_OUTPUT" ;;
+            *)
+              echo "ok=false" >> "$GITHUB_OUTPUT"
+              if [ "${{ github.event.action }}" = "opened" ]; then
+                gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body "このフォームは研究室のメンバーだけが使えます。追加したい内容があれば、研究室のメンバーに連絡してください。"
+                gh issue close "$ISSUE" -R "$GITHUB_REPOSITORY" --reason "not planned"
+              fi
+              ;;
+          esac
+
+      - uses: actions/checkout@v4
+        if: steps.member.outputs.ok == 'true'
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: フォームの内容をデータに追加
+        id: apply
+        if: steps.member.outputs.ok == 'true'
+        run: |
+          set +e
+          python3 .github/scripts/form_to_data.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/form"
+          code=$?
+          set -e
+          if [ "$code" = 3 ]; then
+            {
+              echo "入力内容に直してほしいところがあります。この Issue を編集（右上の「…」→「Edit」）して直すと、もう一度確認します。"
+              echo
+              cat "$RUNNER_TEMP/form/errors.md"
+            } > "$RUNNER_TEMP/comment.md"
+            gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          [ "$code" = 0 ] || exit "$code"
+          if git diff --quiet; then echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: ブランチを作って PR を出す（すでにあれば更新）
+        if: steps.apply.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add data/news.json data/achievements.json
+          git commit -q -F "$RUNNER_TEMP/form/title.txt"
+          git push -f origin "$BRANCH"
+
+          {
+            echo "Issue #$ISSUE のフォームから自動で作った PR です。"
+            echo
+            echo "## 追加する内容"
+            cat "$RUNNER_TEMP/form/summary.md"
+            echo
+            echo "## 確認する人へ"
+            echo "- フォームを送った本人以外の人が、内容を確認して承認してください。"
+            echo "- 直したいところがあれば、Issue #$ISSUE を編集すると、この PR も作り直されます。"
+            echo "- マージすると Issue #$ISSUE は自動で閉じます。"
+            echo
+            echo "Closes #$ISSUE"
+          } > "$RUNNER_TEMP/body.md"
+
+          pr=$(gh pr list -R "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" -R "$GITHUB_REPOSITORY" --title "$(cat "$RUNNER_TEMP/form/title.txt")" --body-file "$RUNNER_TEMP/body.md"
+            gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body "編集内容で PR #$pr を更新しました。"
+          else
+            url=$(gh pr create -R "$GITHUB_REPOSITORY" --base "${{ github.event.repository.default_branch }}" --head "$BRANCH" \
+              --title "$(cat "$RUNNER_TEMP/form/title.txt")" --body-file "$RUNNER_TEMP/body.md")
+            gh issue comment "$ISSUE" -R "$GITHUB_REPOSITORY" --body "PR を作りました：$url
+          研究室のメンバーが確認・承認してマージすると、サイトのデータに入ります（大学サーバーへのアップロードは別途）。"
+          fi

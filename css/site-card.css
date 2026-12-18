@@ -165,6 +165,7 @@ a:hover { color: var(--color-text); }
 .paper-venue, .pres-event { font-size: 14px; color: var(--color-muted); font-style: italic; }
 .pres-format { display: inline-block; padding: 0 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; margin-bottom: 4px; background: var(--color-soft); color: var(--color-link); }
 .format-oral { background: var(--color-key); color: var(--color-text); }
+.format-invited { background: var(--color-link); color: #fff; }
 .pres-meta { font-size: 13.5px; color: var(--color-muted); }
 
 /* ---- お問い合わせ */
@@ -186,6 +187,10 @@ a:hover { color: var(--color-text); }
 .footer-nav a { color: var(--color-on-text-muted); text-decoration: none; }
 .footer-nav a:hover { color: var(--color-key); }
 .copyright { grid-column: 1 / -1; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .15); font-size: 12px; }
+
+/* 研究業績：年度ごとの見出し */
+.ach-year-title { margin: 28px 0 6px; font-size: 16px; font-weight: 700; letter-spacing: .06em; color: var(--color-link); }
+.legend + .ach-year-title { margin-top: 12px; }
 
 @media (max-width: 860px) {
   .site-header-inner { grid-template-columns: 1fr; gap: 8px; }

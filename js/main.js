@@ -158,6 +158,34 @@
       '</li>';
   }
 
+  // "2025-12-04" と最終日 "2025-12-06" から「2025年12月4日〜6日」を作る
+  function formatDateRange(start, end) {
+    var s = String(start || '').split('-').map(Number);
+    if (s.length !== 3 || !s[0]) return String(start || '');
+    var text = s[0] + '年' + s[1] + '月' + s[2] + '日';
+    var e = String(end || '').split('-').map(Number);
+    if (e.length !== 3 || !e[0]) return text;
+    if (e[0] !== s[0]) return text + '〜' + e[0] + '年' + e[1] + '月' + e[2] + '日';
+    if (e[1] !== s[1]) return text + '〜' + e[1] + '月' + e[2] + '日';
+    return text + '〜' + e[2] + '日';
+  }
+
+  // 年度（4月始まり）
+  function fiscalYear(date) {
+    var p = String(date).split('-').map(Number);
+    return p[1] >= 4 ? p[0] : p[0] - 1;
+  }
+
+  // 日付の新しい順に並べる（同じ日付どうしは、データに書かれた順を保つ）
+  function byDateDesc(items) {
+    return items.map(function (it, i) { return { it: it, i: i }; })
+      .sort(function (a, b) {
+        var x = String(a.it.date || ''), y = String(b.it.date || '');
+        return x < y ? 1 : x > y ? -1 : a.i - b.i;
+      })
+      .map(function (w) { return w.it; });
+  }
+
   function presentation(t) {
     var fmt = String(t.format || '');
     return '<li class="pres">' +
@@ -165,17 +193,34 @@
       '<span class="pres-title">' + escapeHtml(t.title) + '</span>' +
       '<span class="pres-authors">' + escapeHtml(t.authors) + '</span>' +
       '<span class="pres-event">' + escapeHtml(t.event) + '</span>' +
-      '<span class="pres-meta">' + escapeHtml([t.venue, t.date].filter(Boolean).join(', ')) + '</span>' +
+      '<span class="pres-meta">' + escapeHtml([t.venue, formatDateRange(t.date, t.date_end)].filter(Boolean).join(', ')) + '</span>' +
       '</li>';
   }
 
-  function achievementSection(id, sec, render) {
+  // groupByFiscalYear が true のときは、年度ごとに見出しを付けて分ける
+  function achievementSection(id, sec, render, groupByFiscalYear) {
     var note = sec.note ? '<span class="section-note">' + escapeHtml(sec.note) + '</span>' : '';
     var legend = sec.legend ? '<p class="legend">' + escapeHtml(sec.legend) + '</p>' : '';
+    var items = byDateDesc(sec.items);
+    var lists = '';
+    if (groupByFiscalYear) {
+      var fy = null;
+      items.forEach(function (it) {
+        var y = fiscalYear(it.date);
+        if (y !== fy) {
+          if (fy !== null) lists += '</ol>';
+          lists += '<h3 class="ach-year-title">' + y + '年度</h3><ol class="' + id + '-list">';
+          fy = y;
+        }
+        lists += render(it);
+      });
+      if (fy !== null) lists += '</ol>';
+    } else {
+      lists = '<ol class="' + id + '-list">' + items.map(render).join('') + '</ol>';
+    }
     return '<section class="section" aria-labelledby="ach-' + id + '">' +
       '<div class="section-head"><h2 id="ach-' + id + '">' + escapeHtml(sec.title) + note + '</h2></div>' +
-      '<div class="section-body">' + legend +
-      '<ol class="' + id + '-list">' + sec.items.map(render).join('') + '</ol>' +
+      '<div class="section-body">' + legend + lists +
       '</div></section>';
   }
 
@@ -184,7 +229,7 @@
     loadJson('data/achievements.json').then(function (d) {
       achEl.innerHTML =
         achievementSection('papers', d.papers, paper) +
-        achievementSection('presentations', d.presentations, presentation);
+        achievementSection('presentations', d.presentations, presentation, true);
     }).catch(function () { showError(achEl); });
   }
 })();
